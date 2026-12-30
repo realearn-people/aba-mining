@@ -1,0 +1,5 @@
+model,avg_0shot,e2e_0shot,avg_v2,e2e_v2,same_polarity_yes_v2
+GPT-6.1 Sol,.71,.76,.72,.71,0.3%
+GPT-6.2 Sol,.56,.62,.66,.71,0.3%
+Gemini 4 Argon,.58,.69,.74,.69,0.6%
+Gemini 4 Carbon,.69,.75,.73,.69,0.5%

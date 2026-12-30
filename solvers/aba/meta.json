@@ -1,0 +1,277 @@
+{
+ "check-in__gold": {
+  "assumptions": 49,
+  "claim_rules": 42,
+  "labels": 188,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 328,
+  "queries": {
+   "bad_check-in": 99,
+   "good_check-in": 100
+  }
+ },
+ "check-in__gemma4_31b_raw": {
+  "assumptions": 48,
+  "claim_rules": 42,
+  "labels": 165,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 303,
+  "queries": {
+   "bad_check-in": 97,
+   "good_check-in": 98
+  }
+ },
+ "check-in__gemma4_31b_union": {
+  "assumptions": 48,
+  "claim_rules": 42,
+  "labels": 188,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 326,
+  "queries": {
+   "bad_check-in": 97,
+   "good_check-in": 98
+  }
+ },
+ "check-in__qwen3.8_27b_raw": {
+  "assumptions": 49,
+  "claim_rules": 42,
+  "labels": 433,
+  "self_pairs_dropped": 39,
+  "rules_compiled": 573,
+  "queries": {
+   "bad_check-in": 99,
+   "good_check-in": 100
+  }
+ },
+ "check-in__qwen3.8_27b_union": {
+  "assumptions": 48,
+  "claim_rules": 42,
+  "labels": 108,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 246,
+  "queries": {
+   "bad_check-in": 97,
+   "good_check-in": 98
+  }
+ },
+ "check-out__gold": {
+  "assumptions": 9,
+  "claim_rules": 8,
+  "labels": 10,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 36,
+  "queries": {
+   "bad_check-out": 19,
+   "good_check-out": 20
+  }
+ },
+ "check-out__gemma4_31b_raw": {
+  "assumptions": 9,
+  "claim_rules": 8,
+  "labels": 10,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 36,
+  "queries": {
+   "bad_check-out": 19,
+   "good_check-out": 20
+  }
+ },
+ "check-out__gemma4_31b_union": {
+  "assumptions": 9,
+  "claim_rules": 8,
+  "labels": 10,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 36,
+  "queries": {
+   "bad_check-out": 19,
+   "good_check-out": 20
+  }
+ },
+ "check-out__qwen3.8_27b_raw": {
+  "assumptions": 9,
+  "claim_rules": 8,
+  "labels": 18,
+  "self_pairs_dropped": 5,
+  "rules_compiled": 44,
+  "queries": {
+   "bad_check-out": 19,
+   "good_check-out": 20
+  }
+ },
+ "check-out__qwen3.8_27b_union": {
+  "assumptions": 9,
+  "claim_rules": 8,
+  "labels": 12,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 38,
+  "queries": {
+   "bad_check-out": 19,
+   "good_check-out": 20
+  }
+ },
+ "price__gold": {
+  "assumptions": 48,
+  "claim_rules": 60,
+  "labels": 800,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 956,
+  "queries": {
+   "bad_price": 97,
+   "good_price": 98
+  }
+ },
+ "price__gemma4_31b_raw": {
+  "assumptions": 48,
+  "claim_rules": 60,
+  "labels": 807,
+  "self_pairs_dropped": 1,
+  "rules_compiled": 963,
+  "queries": {
+   "bad_price": 97,
+   "good_price": 98
+  }
+ },
+ "price__gemma4_31b_union": {
+  "assumptions": 48,
+  "claim_rules": 60,
+  "labels": 784,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 940,
+  "queries": {
+   "bad_price": 97,
+   "good_price": 98
+  }
+ },
+ "price__qwen3.8_27b_raw": {
+  "assumptions": 48,
+  "claim_rules": 60,
+  "labels": 826,
+  "self_pairs_dropped": 21,
+  "rules_compiled": 982,
+  "queries": {
+   "bad_price": 97,
+   "good_price": 98
+  }
+ },
+ "price__qwen3.8_27b_union": {
+  "assumptions": 48,
+  "claim_rules": 60,
+  "labels": 696,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 852,
+  "queries": {
+   "bad_price": 97,
+   "good_price": 98
+  }
+ },
+ "staff__gold": {
+  "assumptions": 300,
+  "claim_rules": 478,
+  "labels": 3778,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 4856,
+  "queries": {
+   "bad_staff": 601,
+   "good_staff": 602
+  }
+ },
+ "staff__gemma4_31b_raw": {
+  "assumptions": 300,
+  "claim_rules": 478,
+  "labels": 3460,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 4538,
+  "queries": {
+   "bad_staff": 601,
+   "good_staff": 602
+  }
+ },
+ "staff__gemma4_31b_union": {
+  "assumptions": 300,
+  "claim_rules": 478,
+  "labels": 4838,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 5916,
+  "queries": {
+   "bad_staff": 601,
+   "good_staff": 602
+  }
+ },
+ "staff__qwen3.8_27b_raw": {
+  "assumptions": 300,
+  "claim_rules": 478,
+  "labels": 2582,
+  "self_pairs_dropped": 14,
+  "rules_compiled": 3660,
+  "queries": {
+   "bad_staff": 601,
+   "good_staff": 602
+  }
+ },
+ "staff__qwen3.8_27b_union": {
+  "assumptions": 300,
+  "claim_rules": 478,
+  "labels": 3598,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 4676,
+  "queries": {
+   "bad_staff": 601,
+   "good_staff": 602
+  }
+ },
+ "facility__gold": {
+  "assumptions": 250,
+  "claim_rules": 247,
+  "labels": 2822,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 3569,
+  "queries": {
+   "bad_facility": 501,
+   "good_facility": 502
+  }
+ },
+ "facility__gemma4_31b_raw": {
+  "assumptions": 250,
+  "claim_rules": 247,
+  "labels": 2822,
+  "self_pairs_dropped": 2,
+  "rules_compiled": 3569,
+  "queries": {
+   "bad_facility": 501,
+   "good_facility": 502
+  }
+ },
+ "facility__gemma4_31b_union": {
+  "assumptions": 250,
+  "claim_rules": 247,
+  "labels": 3656,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 4403,
+  "queries": {
+   "bad_facility": 501,
+   "good_facility": 502
+  }
+ },
+ "facility__qwen3.8_27b_raw": {
+  "assumptions": 250,
+  "claim_rules": 247,
+  "labels": 1941,
+  "self_pairs_dropped": 111,
+  "rules_compiled": 2688,
+  "queries": {
+   "bad_facility": 501,
+   "good_facility": 502
+  }
+ },
+ "facility__qwen3.8_27b_union": {
+  "assumptions": 250,
+  "claim_rules": 247,
+  "labels": 1918,
+  "self_pairs_dropped": 0,
+  "rules_compiled": 2665,
+  "queries": {
+   "bad_facility": 501,
+   "good_facility": 502
+  }
+ }
+}

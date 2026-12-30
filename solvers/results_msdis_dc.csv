@@ -1,0 +1,11 @@
+framework,claim,msdis,seconds,aspforaba_dc_co
+check-out__gold,good_check-out,YES,0.49,YES
+check-out__gold,bad_check-out,YES,0.49,YES
+check-in__gold,good_check-in,YES,0.56,YES
+check-in__gold,bad_check-in,YES,0.60,YES
+price__gold,bad_price,YES,0.83,YES
+price__gold,good_price,YES,0.87,YES
+staff__gold,good_staff,YES,1.72,YES
+staff__gold,bad_staff,YES,3.39,YES
+facility__gold,bad_facility,YES,1.12,YES
+facility__gold,good_facility,YES,1.27,YES
