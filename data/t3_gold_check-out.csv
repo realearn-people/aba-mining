@@ -1,0 +1,9 @@
+id,assumption_support,proposition,gold,human_1,human_2,human_3,human_4
+1,good_check-out_time,staff_not_allow_late_check-out_for_delay_plane,Yes,Yes,Yes,Yes,Yes
+2,allow_to_check-out_later,staff_not_allow_late_check-out_for_delay_plane,Yes,Yes,Yes,Yes,Yes
+3,fast_check-out,staff_not_allow_late_check-out_for_delay_plane,No,No,No,No,No
+4,no_problem_left_at_night,staff_not_allow_late_check-out_for_delay_plane,No,No,No,No,No
+5,staff_give_early_check-out,staff_not_allow_late_check-out_for_delay_plane,No,No,No,No,No
+6,late_departure_no_extra_cost,staff_not_allow_late_check-out_for_delay_plane,Yes,Yes,Yes,Yes,Yes
+7,hotel_allow_late_departure,staff_not_allow_late_check-out_for_delay_plane,Yes,Yes,Yes,Yes,Yes
+8,possibility_for_late_check_out,staff_not_allow_late_check-out_for_delay_plane,Yes,Yes,Yes,Yes,Yes
