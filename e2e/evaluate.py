@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Reproduce the Task 3 and end-to-end results (Table 6, the open models of Table 8, and the main-study models end to end).
+"""Reproduce the Task 3 and end-to-end results (T3 prompt families, label repairs for the open models, and the main-study models end to end).
 
     pip install numpy pandas
-    python3 e2e/evaluate.py families     # Table 6: F1 on G1 per topic, and end-to-end F1
-    python3 e2e/evaluate.py repairs      # Table 8, Gemma 4 and Qwen 3.8
-    python3 e2e/evaluate.py main-study   # models of Table 5, end to end (four topics)
+    python3 e2e/evaluate.py families     # F1 on G1 per topic, and end-to-end F1
+    python3 e2e/evaluate.py repairs      # label repairs, Gemma 4 and Qwen 3.8
+    python3 e2e/evaluate.py main-study   # main-study models, end to end (four topics)
 
 Framework: one assumption per support. "Yes" on (assumption of s, proposition t) is an attack t -> s.
 G1 = positive assumption, negative proposition; G2 = the reverse; G3/G4 = same polarity.
